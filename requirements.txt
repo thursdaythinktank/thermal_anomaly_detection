@@ -1,0 +1,38 @@
+# Core
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Database
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.9
+alembic>=1.12.0
+
+# API
+fastapi>=0.104.0
+uvicorn>=0.24.0
+
+# ML/Data
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+lightgbm>=4.0.0
+xgboost>=2.0.0
+
+# Visualization/Dashboard
+streamlit>=1.28.0
+plotly>=5.18.0
+
+# Thermal Analysis
+opencv-python>=4.8.0
+pillow>=10.0.0
+
+# Weather
+openmeteo-requests>=1.2.0
+requests>=2.31.0
+
+# Utilities
+python-multipart>=0.0.6
+
+# Google Solar API Integration
+httpx>=0.25.0
+tifffile>=2023.9.0
